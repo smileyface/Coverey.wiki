@@ -1,0 +1,1 @@
+_v0.1.0_ - [File Scrapping] Metadata and file contents added to dictionary of file locations and .pyc and __init__.py files are ignored.
